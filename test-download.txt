@@ -1,0 +1,3 @@
+amity public download test
+This file exists to prove the link opens without a GitHub account.
+Created 2026-12-25.
